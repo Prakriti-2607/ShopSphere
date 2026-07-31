@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Category | ShopSphere</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/category.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="icon" type="image/png" href="images/logo-icon.png">
+
+</head>
+
+<body>
+
+<header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+                Shop<span>Sphere</span>
+            </div>
+
+            <ul class="nav-links">
+
+                <li><a href="index.html" class="active">Home</a></li>
+
+                <li><a href="products.html">Products</a></li>
+
+                <li><a href="#">Categories</a></li>
+
+                <li><a href="#">Deals</a></li>
+
+                <li><a href="#">Contact</a></li>
+
+                <li>
+                   <a href="cart.html">
+                     Cart (<span id="cartCount">0</span>)
+                    </a>
+                </li>
+
+            </ul>
+
+            <div class="search-box">
+
+                <input type="text" placeholder="Search products...">
+
+                <button>
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+
+            </div>
+
+            <div class="icons">
+
+                <a href="wishlist.html">
+                    <i class="fa-regular fa-heart"></i>
+                </a>
+
+                <a href="cart.html">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </a>
+
+                <a href="login.html" class="login-btn">
+                    Login
+                </a>
+
+            </div>
+
+            <div class="menu-btn" id="menuBtn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+
+        </nav>
+
+    </header>
+
+<section class="category-page">
+
+<div class="container">
+
+<h2 id="categoryTitle">
+
+Category
+
+</h2>
+
+<div class="products-grid"
+
+id="categoryProducts">
+
+</div>
+
+</div>
+
+</section>
+
+<script src="js/cartCounter.js"></script>
+<script src="js/wishlistCounter.js"></script>
+
+<script src="js/products.js"></script>
+<script src="js/search.js"></script>
+
+<script src="js/cartManager.js"></script>
+<script src="js/wishlistManager.js"></script>
+
+<script src="js/category.js"></script>
+
+</body>
+
+</html>

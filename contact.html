@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | ShopSphere</title>
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+    <link rel="stylesheet"
+          href="css/contact.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="icon" type="image/png" href="images/logo-icon.png">
+
+</head>
+
+<body>
+  <!-- ================= HEADER ================= -->
+
+  <header>
+
+    <nav class="navbar">
+
+      <div class="logo">
+
+         <a href="index.html">
+
+             <img src="images/logo-icon.png" alt="ShopSphere Logo">
+
+             <span>ShopSphere</span>
+
+            </a>
+
+        </div>
+
+      <ul class="nav-links" id="navLinks">
+
+        <li><a href="index.html">Home</a></li>
+
+        <li><a href="products.html">Products</a></li>
+
+        <li><a href="categories.html">Categories</a></li>
+
+        <li><a href="deals.html">Deals</a></li>
+        
+        <li><a href="contact.html" class="active">Contact</a></li>
+
+      </ul>
+
+      <div class="search-box">
+
+          <input
+             type="text"
+             id="searchInput"
+             placeholder="Search products..."
+            >
+
+           <button id="searchBtn">
+             <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+
+        </div>
+        <div id="searchResults" class="search-results"></div>
+
+      <div class="icons">
+
+        <!-- Wishlist -->
+        <a href="wishlist.html" title="Wishlist">
+          <i class="fa-regular fa-heart"></i>
+        </a>
+
+        <!-- Cart -->
+        <a href="cart.html" class="cart-icon">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span id="cartCount">0</span>
+        </a>
+
+        <!-- Login -->
+        <div class="profile-menu">
+
+          <a href="login.html" class="login-link">
+            <i class="fa-regular fa-user"></i>
+             Login
+          </a>
+
+          <div class="profile-dropdown">
+
+            <a href="#">My Account</a>
+
+            <a href="#">My Orders</a>
+
+            <a href="#" id="logoutBtn">Logout</a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="menu-btn" id="menuBtn">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+
+    </nav>
+
+  </header>
+  <!-- ================= CONTACT HERO ================= -->
+
+  <section class="contact-hero">
+
+    <div class="contact-hero-content">
+
+      <span class="contact-tag">
+        WE'D LOVE TO HEAR FROM YOU
+      </span>
+
+      <h1>Contact ShopSphere</h1>
+
+      <p>
+
+        Have questions, feedback, or need assistance?
+        Our team is always ready to help you with your shopping experience.
+
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- ================= CONTACT INFO ================= -->
+
+  <section class="contact-info">
+
+    <div class="section-title">
+
+        <h2>Get In Touch</h2>
+
+        <p>
+            Reach out through any of the following ways.
+        </p>
+
+    </div>
+
+    <div class="contact-grid">
+
+        <div class="contact-card">
+
+            <i class="fa-solid fa-location-dot"></i>
+
+            <h3>Address</h3>
+
+            <p>
+
+                ShopSphere Headquarters<br>
+
+                101 Innovation Avenue<br>
+
+                Tech City, TC 12345
+
+            </p>
+
+        </div>
+
+        <div class="contact-card">
+
+            <i class="fa-solid fa-phone"></i>
+
+            <h3>Phone</h3>
+
+            <p>
+
+                +1 (555) 123-4567
+
+            </p>
+
+        </div>
+
+        <div class="contact-card">
+
+            <i class="fa-solid fa-envelope"></i>
+
+            <h3>Email</h3>
+
+            <p>
+
+                support@shopsphere-demo.com
+
+            </p>
+
+        </div>
+
+        <div class="contact-card">
+
+            <i class="fa-solid fa-clock"></i>
+
+            <h3>Working Hours</h3>
+
+            <p>
+
+                Mon - Fri<br>
+
+                9:00 AM - 6:00 PM
+
+            </p>
+
+        </div>
+
+    </div>
+
+  </section>
+
+  <!-- ================= CONTACT FORM ================= -->
+
+  <section class="contact-form-section">
+
+    <div class="section-title">
+
+        <h2>Send Us a Message</h2>
+
+        <p>
+
+            We'd love to hear from you.
+            Fill out the form below and we'll get back to you.
+
+        </p>
+
+    </div>
+
+    <form id="contactForm" class="contact-form">
+
+        <div class="form-row">
+
+            <input
+                type="text"
+                placeholder="Your Name"
+                required
+            >
+
+            <input
+                type="email"
+                placeholder="Your Email"
+                required
+            >
+
+        </div>
+
+        <input
+            type="text"
+            placeholder="Subject"
+            required
+        >
+
+        <textarea
+            rows="6"
+            placeholder="Your Message"
+            required
+        ></textarea>
+
+        <button type="submit">
+
+            Send Message
+
+        </button>
+
+    </form>
+
+  </section>
+
+  <!-- ================= FIND US ================= -->
+
+  <section class="find-us">
+
+    <div class="section-title">
+
+        <h2>Find Us</h2>
+
+        <p>
+
+            Visit our headquarters or connect with us online.
+
+        </p>
+
+    </div>
+
+    <div class="map-placeholder">
+
+        <i class="fa-solid fa-location-dot"></i>
+
+        <h3>ShopSphere Headquarters</h3>
+
+        <p>
+
+            Interactive Map Coming Soon
+
+        </p>
+
+    </div>
+
+  </section>
+
+  <!-- ================= FAQ ================= -->
+
+  <section class="faq-section">
+
+    <div class="section-title">
+
+        <h2>Frequently Asked Questions</h2>
+
+    </div>
+
+    <div class="faq">
+
+        <div class="faq-item">
+
+            <button class="faq-question">
+
+                How long does delivery take?
+
+            </button>
+
+            <div class="faq-answer">
+
+                Standard delivery usually takes 3–7 business days.
+
+            </div>
+
+        </div>
+
+        <div class="faq-item">
+
+            <button class="faq-question">
+
+                Can I return a product?
+
+            </button>
+
+            <div class="faq-answer">
+
+                Yes. Returns are accepted within 10 days of purchase.
+
+            </div>
+
+        </div>
+
+        <div class="faq-item">
+
+            <button class="faq-question">
+
+                Is Cash on Delivery available?
+
+            </button>
+
+            <div class="faq-answer">
+
+                Yes, Cash on Delivery is available on eligible orders.
+
+            </div>
+
+        </div>
+
+    </div>
+
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+
+  <footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-column">
+
+            <h2 class="footer-logo">
+                Shop<span>Sphere</span>
+            </h2>
+
+            <p>
+                ShopSphere is your trusted destination for quality products,
+                exciting deals, and a seamless shopping experience.
+            </p>
+
+        </div>
+
+        <div class="footer-column">
+
+            <h3>Quick Links</h3>
+
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="cart.html">Cart</a>
+            <a href="wishlist.html">Wishlist</a>
+
+        </div>
+
+        <div class="footer-column">
+
+            <h3>Categories</h3>
+
+            <a href="#">Electronics</a>
+            <a href="#">Fashion</a>
+            <a href="#">Beauty</a>
+            <a href="#">Sports</a>
+
+        </div>
+
+        <div class="footer-column">
+
+            <h3>Customer Support</h3>
+
+            <a href="#">Help Center</a>
+            <a href="#">Shipping</a>
+            <a href="#">Returns</a>
+            <a href="#">Privacy Policy</a>
+
+        </div>
+
+        <div class="footer-column">
+
+            <h3>Follow Us</h3>
+
+            <div class="social-icons">
+
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+
+                <a href="#"><i class="fab fa-instagram"></i></a>
+
+                <a href="#"><i class="fab fa-x-twitter"></i></a>
+
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        © 2026 ShopSphere. All Rights Reserved.
+
+    </div>
+
+  </footer>
+
+  <button id="backToTop" class="back-to-top">
+     <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+  <script src="js/contact.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/search.js"></script>
+
+</body>
+</html>

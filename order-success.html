@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Order Successful | ShopSphere</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="css/order-success.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="images/logo-icon.png">
+
+</head>
+
+<body>
+
+<section class="success-section">
+
+    <div class="success-card">
+
+        <div class="success-icon">
+
+            <i class="fa-solid fa-circle-check"></i>
+
+        </div>
+
+        <h1>Order Placed Successfully!</h1>
+
+        <p>
+
+            Thank you for shopping with ShopSphere.
+
+            Your order has been placed successfully.
+
+        </p>
+
+        <div class="order-id">
+
+            Order ID :
+            <span id="orderNumber"></span>
+
+        </div>
+
+        <a href="index.html" class="continue-btn">
+
+            Continue Shopping
+
+        </a>
+
+    </div>
+
+</section>
+<!-- ================= FOOTER ================= -->
+
+   <footer class="footer">
+
+      <div class="footer-container">
+
+          <div class="footer-column">
+
+             <h2 class="footer-logo">
+                Shop<span>Sphere</span>
+              </h2>
+
+              <p>
+                ShopSphere is your trusted destination for quality products,
+                exciting deals, and a seamless shopping experience.
+              </p>
+
+            </div>
+
+            <div class="footer-column">
+
+             <h3>Quick Links</h3>
+
+            
+             <a href="index.html">Home</a>
+            
+             <a href="products.html">Products</a>
+            
+             <a href="cart.html">Cart</a>
+             <a href="wishlist.html">Wishlist</a>
+
+            </div>
+
+            <div class="footer-column">
+
+             <h3>Categories</h3>
+
+             <a href="#">Electronics</a>
+             <a href="#">Fashion</a>
+             <a href="#">Beauty</a>
+             <a href="#">Sports</a>
+
+            </div>
+
+            <div class="footer-column">
+
+             <h3>Customer Support</h3>
+
+             <a href="#">Help Center</a>
+             <a href="#">Shipping</a>
+             <a href="#">Returns</a>
+             <a href="#">Privacy Policy</a>
+
+            </div>
+
+           <div class="footer-column">
+
+             <h3>Follow Us</h3>
+
+             <div class="social-icons">
+
+                 <a href="#"><i class="fab fa-facebook-f"></i></a>
+
+                 <a href="#"><i class="fab fa-instagram"></i></a>
+
+                 <a href="#"><i class="fab fa-x-twitter"></i></a>
+
+                 <a href="#"><i class="fab fa-linkedin-in"></i></a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+         © 2026 ShopSphere. All Rights Reserved.
+
+        </div>
+
+    </footer>
+
+  <script>
+
+    document.getElementById("orderNumber").textContent =
+    "#SS" + Math.floor(Math.random() * 900000 + 100000);
+
+   </script>
+
+</body>
+
+</html>

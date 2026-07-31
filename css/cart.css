@@ -1,0 +1,347 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: #f8fafc;
+}
+
+/* Cart */
+
+.cart-container {
+
+    width: 90%;
+    margin: 60px auto;
+
+}
+
+.cart-container h1 {
+
+    margin-bottom: 35px;
+    color: #1E293B;
+
+}
+
+.empty-cart {
+
+    text-align: center;
+
+    padding: 80px;
+
+    background: white;
+
+    border-radius: 15px;
+
+    font-size: 22px;
+
+    color: #64748B;
+
+}
+
+.cart-summary{
+
+    margin-top:40px;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:flex-end;
+
+    gap:40px;
+
+}
+
+#checkoutBtn {
+
+    background: #2563EB;
+
+    color: white;
+
+    border: none;
+
+    padding: 15px 35px;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    font-size: 16px;
+
+}
+
+#checkoutBtn:hover {
+
+    background: #1D4ED8;
+
+}
+
+.cart-card{
+
+    display:flex;
+
+    gap:30px;
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    margin-bottom:25px;
+
+    align-items:center;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+}
+
+.cart-card img{
+
+    width:180px;
+
+    height:180px;
+
+    object-fit:cover;
+
+    border-radius:12px;
+
+}
+
+.cart-details{
+
+    flex:1;
+
+}
+
+.cart-details h2{
+
+    margin-bottom:15px;
+
+    color:#1E293B;
+
+}
+
+.cart-details p{
+
+    margin-bottom:10px;
+
+    color:#64748B;
+
+}
+
+.quantity-box{
+
+display:flex;
+
+align-items:center;
+
+gap:15px;
+
+margin:15px 0;
+
+}
+
+.quantity-box button{
+
+width:40px;
+
+height:40px;
+
+border:none;
+
+background:#2563EB;
+
+color:white;
+
+font-size:20px;
+
+border-radius:8px;
+
+cursor:pointer;
+
+}
+
+.quantity-box span{
+
+font-size:20px;
+
+font-weight:600;
+
+}
+/* ================= CART BUTTONS ================= */
+
+.cart-buttons{
+
+    display:flex;
+    gap:15px;
+    justify-content:center;
+    flex-wrap:wrap;
+    margin-top:25px;
+
+}
+
+.cart-buttons button{
+
+    border:none;
+    padding:14px 28px;
+    border-radius:10px;
+    font-size:15px;
+    font-weight:500;
+    cursor:pointer;
+    transition:.3s;
+
+}
+
+/* Continue Shopping */
+
+#continueShopping{
+
+    background:#E2E8F0;
+    color:#1E293B;
+
+}
+
+#continueShopping:hover{
+
+    background:#CBD5E1;
+
+}
+
+/* Empty Cart */
+
+#emptyCart{
+
+    background:#EF4444;
+    color:#fff;
+
+}
+
+#emptyCart:hover{
+
+    background:#DC2626;
+
+}
+
+/* Checkout */
+
+#checkoutBtn{
+
+    background:#2563EB;
+    color:#fff;
+
+}
+
+#checkoutBtn:hover{
+
+    background:#1D4ED8;
+
+}
+/* ================= PRICE SUMMARY ================= */
+
+.price-summary{
+
+    width:100%;
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+
+}
+
+.summary-row{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    font-size:18px;
+    color:#1E293B;
+
+}
+
+.price-summary hr{
+
+    border:none;
+    border-top:1px solid #E2E8F0;
+    margin:5px 0;
+
+}
+
+.summary-row.total{
+
+    font-size:22px;
+    font-weight:700;
+    color:#2563EB;
+
+}
+/* ================= CART INFO ================= */
+
+.cart-info{
+
+    margin:15px 0;
+
+}
+
+.cart-info p{
+
+    margin:8px 0;
+
+    font-size:17px;
+
+    color:#475569;
+
+}
+
+.cart-info strong{
+
+    color:#1E293B;
+
+    margin-right:8px;
+
+}
+/* ================= REMOVE BUTTON ================= */
+
+.remove-btn{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    margin-top:15px;
+
+    padding:12px 22px;
+
+    background:#EF4444;
+
+    color:#fff;
+
+    border:none;
+
+    border-radius:10px;
+
+    font-size:15px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.remove-btn:hover{
+
+    background:#DC2626;
+
+    transform:translateY(-2px);
+
+}

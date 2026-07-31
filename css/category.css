@@ -1,0 +1,26 @@
+.category-page{
+
+    padding:120px 8%;
+
+    min-height:80vh;
+
+}
+
+.category-page h2{
+
+    text-align:center;
+
+    margin-bottom:40px;
+
+}
+
+.products-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(260px,1fr));
+
+    gap:30px;
+
+}

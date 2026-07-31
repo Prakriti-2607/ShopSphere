@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Categories | ShopSphere</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" href="images/logo-icon.png">
+
+</head>
+
+<body>
+    
+    <!-- ================= HEADER ================= -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+
+             <a href="index.html">
+
+               <img src="images/logo-icon.png" alt="ShopSphere Logo">
+
+               <span>ShopSphere</span>
+
+              </a>
+
+            </div>
+
+            <ul class="nav-links" id="navLinks">
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="products.html">Products</a></li>
+
+                <li><a href="categories.html" class="active">Categories</a></li>
+
+                <li><a href="deals.html">Deals</a></li>
+
+                <a href="contact.html">
+                 Contact
+                </a>
+
+            </ul>
+
+            <div class="search-box">
+
+              <input
+                type="text"
+                id="searchInput"
+                placeholder="Search products..."
+              >
+
+              <button id="searchBtn">
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </button>
+
+            </div>
+            <div id="searchResults" class="search-results"></div>
+
+            <div class="icons">
+
+              <!-- Wishlist -->
+              <a href="wishlist.html" title="Wishlist">
+                <i class="fa-regular fa-heart"></i>
+              </a>
+
+              <!-- Cart -->
+              <a href="cart.html" class="cart-icon">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span id="cartCount">0</span>
+              </a>
+
+              <!-- Login -->
+              <a href="login.html" class="login-link">
+               <i class="fa-regular fa-user"></i>
+                Login
+              </a>
+
+            </div>
+
+            <div class="menu-btn" id="menuBtn">
+              <i class="fa-solid fa-bars"></i>
+            </div>
+
+        </nav>
+
+    </header>
+
+    <section class="categories">
+
+      <div class="section-title">
+
+          <h2>Shop by Category</h2>
+
+          <p>
+            Explore products from your favourite categories.
+          </p>
+
+        </div>
+
+        <div class="category-grid">
+
+          <a href="products.html?category=electronics" class="category-link">
+
+             <div class="category-card">
+
+                 <img src="images/categories/electronics.jpeg" alt="Electronics">
+
+                 <h3>Electronics</h3>
+
+                </div>
+
+            </a>
+
+            <a href="products.html?category=fashion" class="category-link">
+
+             <div class="category-card">
+
+                 <img src="images/categories/fashion.jpeg" alt="Fashion">
+
+                 <h3>Fashion</h3>
+
+                </div>
+
+            </a>
+
+            <a href="products.html?category=beauty" class="category-link">
+
+             <div class="category-card">
+
+                 <img src="images/categories/beauty.jpeg" alt="Beauty">
+
+                 <h3>Beauty</h3>
+
+                </div>
+
+            </a>
+
+            <a href="products.html?category=sports" class="category-link">
+
+             <div class="category-card">
+
+                 <img src="images/categories/sports.jpeg" alt="Sports">
+
+                 <h3>Sports</h3>
+
+                </div>
+
+            </a>
+
+            <a href="products.html?category=toys" class="category-link">
+
+             <div class="category-card">
+
+                 <img src="images/categories/toys.jpeg" alt="Toys">
+
+                 <h3>Toys</h3>
+
+                </div>
+
+            </a>
+
+            <a href="products.html?category=groceries" class="category-link">
+
+             <div class="category-card">
+
+                 <img src="images/categories/groceries.jpeg" alt="Groceries">
+
+                 <h3>Groceries</h3>
+
+                </div>
+
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+   <footer class="footer">
+
+      <div class="footer-container">
+
+          <div class="footer-column">
+
+             <h2 class="footer-logo">
+                Shop<span>Sphere</span>
+              </h2>
+
+              <p>
+                ShopSphere is your trusted destination for quality products,
+                exciting deals, and a seamless shopping experience.
+              </p>
+
+            </div>
+
+            <div class="footer-column">
+
+              <h3>Quick Links</h3>
+
+              <a href="index.html">Home</a>
+              <a href="products.html">Products</a>
+              <a href="cart.html">Cart</a>
+              <a href="wishlist.html">Wishlist</a>
+
+            </div>
+
+            <div class="footer-column">
+
+             <h3>Categories</h3>
+
+             <a href="#">Electronics</a>
+             <a href="#">Fashion</a>
+             <a href="#">Beauty</a>
+             <a href="#">Sports</a>
+
+            </div>
+
+            <div class="footer-column">
+
+             <h3>Customer Support</h3>
+
+             <a href="#">Help Center</a>
+             <a href="#">Shipping</a>
+             <a href="#">Returns</a>
+             <a href="#">Privacy Policy</a>
+
+            </div>
+
+            <div class="footer-column">
+
+              <h3>Follow Us</h3>
+
+              <div class="social-icons">
+
+                 <a href="#"><i class="fab fa-facebook-f"></i></a>
+
+                 <a href="#"><i class="fab fa-instagram"></i></a>
+
+                 <a href="#"><i class="fab fa-x-twitter"></i></a>
+
+                 <a href="#"><i class="fab fa-linkedin-in"></i></a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+       <div class="footer-bottom">
+
+         © 2026 ShopSphere. All Rights Reserved.
+
+        </div>
+
+    </footer>
+
+    <button id="backToTop" class="back-to-top">
+     <i class="fa-solid fa-arrow-up"></i>
+    </button>
+    
+    <script src="js/products.js"></script>
+    <script src="js/search.js"></script>
+
+</body>
+
+</html>
